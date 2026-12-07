@@ -4,6 +4,10 @@ Mahudas的plugin，針對本機進行資料的cache。
 + 每個cache pool可以設定自己的maxSize、TTL、以及strategy(資料滿的時候的取捨策略)
 
 ## 安裝
+需求：
++ Node.js 20 以上
++ Mahudas 0.3.x（0.2.x 請使用 @mahudas/localcache 0.2.x）
+
 ```
 npm i @mahudas/localcache
 ```
